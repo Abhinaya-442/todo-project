@@ -1,0 +1,6 @@
+<h2> edit_task</h2>
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="task" value="{{task.task}}">
+    <button type="submit"> update</button>
+</form>
